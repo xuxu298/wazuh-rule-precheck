@@ -28,7 +28,16 @@ Exit code: `2` something stops the manager, `1` rules will be ignored, `0` nothi
 { "mcpServers": { "wazuh-rule-precheck": { "command": "node", "args": ["/path/to/wazuh-rule-precheck/mcp-server.js"] } } }
 ```
 
-Tools: `wazuh_rule_precheck` (files, wazuh_version) and `wazuh_v5_readiness` (files). Offline, read-only, no credentials. A Claude skill is in `SKILL.md`.
+Tools: `wazuh_rule_precheck` (files, wazuh_version) and `wazuh_v5_readiness` (files).
+
+Or in Docker (stdio, runs with no network):
+
+```bash
+docker build -t wazuh-rule-precheck .
+docker run -i --rm --network none wazuh-rule-precheck
+```
+
+Offline, read-only, no credentials. A Claude skill is in `SKILL.md`.
 
 ## What it checks (Wazuh 4.x)
 
