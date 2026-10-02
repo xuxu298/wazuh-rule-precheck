@@ -1,0 +1,1 @@
+<decoder name="t7child"><parent>no-such-parent</parent><regex>(\S+)</regex><order>srcip</order></decoder>

@@ -1,0 +1,1 @@
+Wazuh 4.14.7, 02/10 16:44: 60 rules if_sid missing (100800-100859) => -t printed 25x7617+25x7619 for rules 100835-100859 only; ossec.log at real start also first names 100835. Rules 100800-100834 never mentioned. Source: src/analysisd/logmsg.h:19 ERRORLIST_MAXSIZE 50; list_op.c OSList_AddData drops first node past max.
