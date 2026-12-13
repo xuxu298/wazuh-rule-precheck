@@ -1,5 +1,7 @@
 # ATK Rule Pre-check for Wazuh: find ignored rules before you restart
 
+[![xuxu298/wazuh-rule-precheck MCP server](https://glama.ai/mcp/servers/xuxu298/wazuh-rule-precheck/badges/score.svg)](https://glama.ai/mcp/servers/xuxu298/wazuh-rule-precheck)
+
 Paste or point it at your custom Wazuh rule and decoder files. It tells you what `wazuh-analysisd` will report when it loads them: rules it will **ignore** because a parent is missing or loads later, duplicate IDs, and the mistakes that **stop the manager from starting**. It does not run Wazuh, reads files only, and sends nothing anywhere.
 
 Three ways to run the same core:
